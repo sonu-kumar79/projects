@@ -1,0 +1,180 @@
+/* === Base Styles === */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* === Glass Card Container === */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px 50px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  color: #fff;
+  width: 90%;
+  max-width: 400px;
+}
+
+/* === Inputs === */
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #f8760c;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+}
+
+input::placeholder {
+  color: #f16d38;
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+}
+
+/* === Button === */
+button {
+  background: #ffffff;
+  color: #f45c5c;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+}
+
+button:hover {
+  background: #ffe6e6;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+}
+
+/* === Result Text === */
+#result {
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fffdfd;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+/* === Animation Container === */
+#effect-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+}
+
+/* === Heart Effect === */
+.heart {
+  position: absolute;
+  font-size: 24px;
+  color: #ff6b81;
+  animation: float 2s ease-in forwards;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-200px) scale(1.5);
+    opacity: 0;
+  }
+}
+
+/* === Confetti Effect === */
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #fff176;
+  border-radius: 50%;
+  animation: confettiFall 2s ease-in forwards;
+}
+
+@keyframes confettiFall {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(200px); opacity: 0; }
+}
+
+/* === Angry Effect === */
+.angry {
+  position: absolute;
+  font-size: 24px;
+  animation: shake 1s ease-in-out forwards;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-10px); }
+  100% { transform: translateX(0); opacity: 0; }
+}
+
+
+/* === Speech Bubbles for Friends === */
+.bubble {
+  position: absolute;
+  font-size: 22px;
+  animation: floatBubble 2.5s ease-in forwards;
+}
+
+@keyframes floatBubble {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-180px) scale(1.2); opacity: 0; }
+}
+
+/* === Sparkles for Affectionate === */
+.sparkle {
+  position: absolute;
+  font-size: 20px;
+  animation: sparkleDance 2s ease-in-out infinite;
+}
+
+@keyframes sparkleDance {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  50% { transform: translate(10px, -10px) scale(1.3); }
+  100% { transform: translate(-10px, 10px) scale(1); opacity: 0; }
+}
+
+/* === Stars for Siblings === */
+.star {
+  position: absolute;
+  font-size: 22px;
+  animation: twinkle 2s linear infinite;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.4); }
+  100% { opacity: 0.2; transform: scale(1); }
+}
